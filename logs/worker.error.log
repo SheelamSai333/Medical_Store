@@ -1,0 +1,798 @@
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14234) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14596) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+2025-09-16 08:14:35,058 Could not connect to Redis instance: Error 111 connecting to 127.0.0.1:11001. Connection refused. Retrying in 2 seconds...
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/rq/worker.py:1302: DeprecationWarning: This process (pid=14845) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  child_pid = os.fork()
+/home/sai/Medical_Store/env/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+  from crypt import crypt as _crypt
+2025-09-16 09:35:46,810 Could not connect to Redis instance: Error 111 connecting to 127.0.0.1:11001. Connection refused. Retrying in 2 seconds...
